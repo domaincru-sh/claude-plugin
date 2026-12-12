@@ -1,0 +1,20 @@
+{
+  "name": "domaincrush",
+  "version": "0.1.0",
+  "description": "Domains, DNS, Webhosting und E-Mail Ihres domaincrush-Kundenkontos aus Claude Code verwalten. Anmeldung per OAuth im Browser, kein Token nötig.",
+  "author": {
+    "name": "domaincrush",
+    "url": "https://domaincru.sh"
+  },
+  "homepage": "https://domaincru.sh/claude",
+  "keywords": [
+    "domains",
+    "dns",
+    "hosting",
+    "email",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://domaincru.sh/datenschutz",
+  "repository": "https://github.com/domaincru-sh/claude-plugin",
+  "license": "MIT"
+}

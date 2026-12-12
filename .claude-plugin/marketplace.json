@@ -1,0 +1,19 @@
+{
+  "name": "domaincrush",
+  "owner": {
+    "name": "domaincrush",
+    "url": "https://github.com/domaincru-sh"
+  },
+  "metadata": {
+    "description": "Plugins von domaincrush (domaincru.sh): Domains, DNS, Webhosting und E-Mail aus Claude Code verwalten."
+  },
+  "plugins": [
+    {
+      "name": "domaincrush",
+      "source": "./plugins/domaincrush",
+      "description": "Domains, DNS, Webhosting und E-Mail Ihres domaincrush-Kundenkontos verwalten (MCP-Server mit OAuth-Anmeldung plus Anleitungen).",
+      "category": "infrastructure",
+      "homepage": "https://domaincru.sh/claude"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "domaincrush": {
+      "type": "http",
+      "url": "https://mcp.domaincru.sh/mcp"
+    }
+  }
+}
