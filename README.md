@@ -9,7 +9,7 @@ Domains, DNS, Webhosting und E-Mail Ihres [domaincrush](https://domaincru.sh)-Ku
 /plugin install domaincrush@domaincrush
 ```
 
-Beim ersten Aufruf eines Tools öffnet sich die Anmeldung im Browser: bei domaincru.sh einloggen, „Erlauben“ klicken, fertig.
+Danach in Claude Code `/mcp` eingeben, **domaincrush** wählen und anmelden: Der Browser öffnet domaincru.sh, dort einloggen, „Erlauben“ klicken, fertig. Meldet Claude Code „Run /reload-plugins to apply“, vorher `/reload-plugins` eingeben.
 
 Ohne Plugin, nur der MCP-Server:
 
